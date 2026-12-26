@@ -1,0 +1,63 @@
+{
+  "held": 73,
+  "comparable": 26,
+  "short": 68,
+  "long": 428,
+  "pooled_entries": 180,
+  "pilot_cost": 192,
+  "budget": 664,
+  "n": 82,
+  "m": 48,
+  "all_long": 118,
+  "reps": 16000,
+  "center": 0.020899204951471385,
+  "scale": 0.9456362409017438,
+  "d": 0.45,
+  "b": 0.32,
+  "tau": 0.02,
+  "min_entry_counts": [
+    18,
+    33
+  ],
+  "critical_and_gamma": [
+    [
+      0,
+      0.42456330560016436
+    ],
+    [
+      0,
+      0.26207874327700664
+    ],
+    [
+      0,
+      0.5423667694008363
+    ]
+  ],
+  "projected_combined_and_fixed": [
+    5.8680466928132464e-18,
+    0.11495232365364172
+  ],
+  "selected": "fixed_binomial",
+  "columns": [
+    "witness_count",
+    "randomised_rejections_integrated",
+    "strict_rejections"
+  ],
+  "counts": {
+    "forced": [
+      14757.0,
+      0.0,
+      0.0
+    ],
+    "fixed_binomial": [
+      14757.0,
+      0.0,
+      0.0
+    ],
+    "budget_binomial": [
+      15870.0,
+      0.0,
+      0.0
+    ]
+  }
+}

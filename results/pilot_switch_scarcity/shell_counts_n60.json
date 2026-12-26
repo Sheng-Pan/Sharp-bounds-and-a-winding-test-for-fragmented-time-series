@@ -1,0 +1,114 @@
+[
+  {
+    "kind": "study1",
+    "level": "base",
+    "binomial": 1360,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 6754
+  },
+  {
+    "kind": "study1",
+    "level": "fast",
+    "binomial": 1390,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 6887
+  },
+  {
+    "kind": "study1",
+    "level": "entry_null",
+    "binomial": 441,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 389
+  },
+  {
+    "kind": "study1",
+    "level": "quadrant",
+    "binomial": 0,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 0
+  },
+  {
+    "kind": "study1",
+    "level": "translated",
+    "binomial": 0,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 0
+  },
+  {
+    "kind": "study1",
+    "level": "markov",
+    "binomial": 1369,
+    "persistence": 0,
+    "completion": 9059,
+    "switch": 6835
+  },
+  {
+    "kind": "study1",
+    "level": "markov_null",
+    "binomial": 444,
+    "persistence": 0,
+    "completion": 450,
+    "switch": 360
+  },
+  {
+    "kind": "power",
+    "level": 0.0,
+    "binomial": 1317,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 6833
+  },
+  {
+    "kind": "power",
+    "level": 0.01,
+    "binomial": 1335,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 3666
+  },
+  {
+    "kind": "power",
+    "level": 0.02,
+    "binomial": 1399,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 2080
+  },
+  {
+    "kind": "power",
+    "level": 0.035,
+    "binomial": 1316,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 1177
+  },
+  {
+    "kind": "power",
+    "level": 0.04003903195662393,
+    "binomial": 1349,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 1145
+  },
+  {
+    "kind": "power",
+    "level": 0.08,
+    "binomial": 1264,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 1127
+  },
+  {
+    "kind": "power",
+    "level": 1.0,
+    "binomial": 1341,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 1341
+  }
+]

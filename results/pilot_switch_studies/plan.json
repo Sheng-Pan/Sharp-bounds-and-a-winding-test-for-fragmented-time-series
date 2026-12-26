@@ -1,0 +1,152 @@
+{
+  "reps": 10000,
+  "block": 100,
+  "seed": 620126741,
+  "folds": 4,
+  "planning_entry": 0.01,
+  "fixed": {
+    "r": 64,
+    "n": 207,
+    "m": 60,
+    "cutoff": 4,
+    "gamma": 0.5612818154758926
+  },
+  "frozen_rule": [
+    1,
+    true,
+    true
+  ],
+  "learner_hashes": {
+    "study1_local_cover_trial.py": "cd9920dbc87aae51a8c1a4d345e8fceacab843cc1a062c14b6ecd1037d5179d8",
+    "study1_local_cover.py": "5197f23b405b7943fa7eb6522a06408189f2b53557256d11056d282200a2c50f"
+  },
+  "cases": [
+    [
+      "study1",
+      "base"
+    ],
+    [
+      "study1",
+      "fast"
+    ],
+    [
+      "study1",
+      "markov"
+    ],
+    [
+      "study1",
+      "entry_null"
+    ],
+    [
+      "study1",
+      "shift_boundary"
+    ],
+    [
+      "study1",
+      "markov_null"
+    ],
+    [
+      "study1",
+      "quadrant"
+    ],
+    [
+      "study1",
+      "translated"
+    ],
+    [
+      "power",
+      0.0
+    ],
+    [
+      "power",
+      0.01
+    ],
+    [
+      "power",
+      0.02
+    ],
+    [
+      "power",
+      0.03
+    ],
+    [
+      "power",
+      0.035
+    ],
+    [
+      "power",
+      0.04003903195662393
+    ],
+    [
+      "power",
+      0.05
+    ],
+    [
+      "power",
+      0.08
+    ],
+    [
+      "power",
+      1.0
+    ],
+    [
+      "boundary",
+      0.0
+    ],
+    [
+      "boundary",
+      0.01
+    ],
+    [
+      "boundary",
+      0.02
+    ],
+    [
+      "boundary",
+      0.03
+    ],
+    [
+      "boundary",
+      0.035
+    ],
+    [
+      "boundary",
+      0.04003903195662393
+    ],
+    [
+      "boundary",
+      0.05
+    ],
+    [
+      "boundary",
+      0.08
+    ],
+    [
+      "boundary",
+      1.0
+    ],
+    [
+      "rank",
+      0.02219941882928371
+    ],
+    [
+      "rank",
+      0.02514178936
+    ],
+    [
+      "rank",
+      0.04439883765856742
+    ]
+  ],
+  "projected_binomial": 0.265473328175504,
+  "enable_oof_counts": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ]
+  ]
+}

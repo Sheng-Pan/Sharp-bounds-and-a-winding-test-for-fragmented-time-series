@@ -1,0 +1,177 @@
+{
+  "designs": [
+    {
+      "n": 30,
+      "m": 296,
+      "cutoff": 2,
+      "gamma": 0.263157099958334,
+      "null_envelope": 0.04999999990000001
+    },
+    {
+      "n": 60,
+      "m": 256,
+      "cutoff": 2,
+      "gamma": 0.4626854718001487,
+      "null_envelope": 0.0499999999
+    },
+    {
+      "n": 90,
+      "m": 216,
+      "cutoff": 2,
+      "gamma": 0.7784518981503774,
+      "null_envelope": 0.0499999999
+    },
+    {
+      "n": 120,
+      "m": 176,
+      "cutoff": 3,
+      "gamma": 0.21691197816759136,
+      "null_envelope": 0.0499999999
+    },
+    {
+      "n": 150,
+      "m": 136,
+      "cutoff": 3,
+      "gamma": 0.5499779927786634,
+      "null_envelope": 0.049999999899999995
+    },
+    {
+      "n": 180,
+      "m": 96,
+      "cutoff": 3,
+      "gamma": 0.818875736478391,
+      "null_envelope": 0.0499999999
+    },
+    {
+      "n": 207,
+      "m": 60,
+      "cutoff": 4,
+      "gamma": 0.5612818154758926,
+      "null_envelope": 0.0499999999
+    }
+  ],
+  "cases": [
+    [
+      "study1",
+      "base"
+    ],
+    [
+      "study1",
+      "fast"
+    ],
+    [
+      "study1",
+      "markov"
+    ],
+    [
+      "study1",
+      "entry_null"
+    ],
+    [
+      "study1",
+      "shift_boundary"
+    ],
+    [
+      "study1",
+      "markov_null"
+    ],
+    [
+      "study1",
+      "quadrant"
+    ],
+    [
+      "study1",
+      "translated"
+    ],
+    [
+      "power",
+      0.0
+    ],
+    [
+      "power",
+      0.01
+    ],
+    [
+      "power",
+      0.02
+    ],
+    [
+      "power",
+      0.03
+    ],
+    [
+      "power",
+      0.035
+    ],
+    [
+      "power",
+      0.04003903195662393
+    ],
+    [
+      "power",
+      0.05
+    ],
+    [
+      "power",
+      0.08
+    ],
+    [
+      "power",
+      1.0
+    ],
+    [
+      "boundary",
+      0.0
+    ],
+    [
+      "boundary",
+      0.01
+    ],
+    [
+      "boundary",
+      0.02
+    ],
+    [
+      "boundary",
+      0.03
+    ],
+    [
+      "boundary",
+      0.035
+    ],
+    [
+      "boundary",
+      0.04003903195662393
+    ],
+    [
+      "boundary",
+      0.05
+    ],
+    [
+      "boundary",
+      0.08
+    ],
+    [
+      "boundary",
+      1.0
+    ],
+    [
+      "rank",
+      0.02219941882928371
+    ],
+    [
+      "rank",
+      0.02514178936
+    ],
+    [
+      "rank",
+      0.04439883765856742
+    ]
+  ],
+  "seed": 635814023,
+  "reps": 10000,
+  "block": 100,
+  "r": 64,
+  "folds": 4,
+  "planning_rate": 0.01
+}

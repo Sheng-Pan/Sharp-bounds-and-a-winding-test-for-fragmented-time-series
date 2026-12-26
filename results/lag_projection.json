@@ -1,0 +1,102 @@
+{
+  "m": 256,
+  "n": 192,
+  "budget": 768,
+  "alpha": 0.05,
+  "reps": 2000,
+  "seed": 46021,
+  "example": {
+    "projection": [
+      0.2054389139826895,
+      0.30013122176947443
+    ],
+    "marginal": [
+      0.0,
+      0.5222805430086553
+    ]
+  },
+  "designs": {
+    "strong": {
+      "flip": 0.0,
+      "identified": [
+        0.25,
+        0.25
+      ],
+      "projection": {
+        "point_hits": 1995,
+        "set_hits": 1995,
+        "width": 0.09697476349521993,
+        "width_se": 0.001287833087774549
+      },
+      "long_projection": {
+        "point_hits": 1998,
+        "set_hits": null,
+        "width": 0.13963145366040805,
+        "width_se": 0.000824651812062339
+      },
+      "all_long": {
+        "point_hits": 1925,
+        "set_hits": null,
+        "width": 0.1265031374043074,
+        "width_se": 0.00011219869790757048
+      },
+      "fallbacks": 8,
+      "long_fallbacks": 3
+    },
+    "weak": {
+      "flip": 0.5,
+      "identified": [
+        0.0,
+        0.5
+      ],
+      "projection": {
+        "point_hits": 2000,
+        "set_hits": 1997,
+        "width": 0.5884113721941553,
+        "width_se": 0.0004183879124509377
+      },
+      "long_projection": {
+        "point_hits": 2000,
+        "set_hits": null,
+        "width": 0.3612364461704515,
+        "width_se": 0.0004501199463991096
+      },
+      "all_long": {
+        "point_hits": 1925,
+        "set_hits": null,
+        "width": 0.1265031374043074,
+        "width_se": 0.00011219869790757048
+      },
+      "fallbacks": 0,
+      "long_fallbacks": 0
+    },
+    "moderate": {
+      "flip": 0.1,
+      "identified": [
+        0.16,
+        0.33999999999999986
+      ],
+      "projection": {
+        "point_hits": 2000,
+        "set_hits": 1998,
+        "width": 0.37375846305528887,
+        "width_se": 0.0008905171485358578
+      },
+      "long_projection": {
+        "point_hits": 2000,
+        "set_hits": null,
+        "width": 0.26685346817060546,
+        "width_se": 0.0005111151154080559
+      },
+      "all_long": {
+        "point_hits": 1925,
+        "set_hits": null,
+        "width": 0.1265031374043074,
+        "width_se": 0.00011219869790757048
+      },
+      "fallbacks": 1,
+      "long_fallbacks": 0
+    }
+  },
+  "extra_seed": 96044
+}

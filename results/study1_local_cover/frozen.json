@@ -1,0 +1,152 @@
+{
+  "designs": [
+    [
+      1,
+      false,
+      false
+    ],
+    [
+      1,
+      false,
+      true
+    ],
+    [
+      1,
+      true,
+      false
+    ],
+    [
+      1,
+      true,
+      true
+    ],
+    [
+      3,
+      false,
+      false
+    ],
+    [
+      3,
+      false,
+      true
+    ],
+    [
+      3,
+      true,
+      false
+    ],
+    [
+      3,
+      true,
+      true
+    ],
+    [
+      7,
+      false,
+      false
+    ],
+    [
+      7,
+      false,
+      true
+    ],
+    [
+      7,
+      true,
+      false
+    ],
+    [
+      7,
+      true,
+      true
+    ]
+  ],
+  "criterion": "minimum pooled observed evaluation score, menu order breaks ties",
+  "totals": [
+    2547,
+    761,
+    371,
+    294,
+    3924,
+    913,
+    452,
+    294,
+    6266,
+    1313,
+    1230,
+    302
+  ],
+  "totals_by_law": {
+    "base": [
+      371,
+      82,
+      80,
+      78,
+      402,
+      82,
+      79,
+      78,
+      782,
+      83,
+      81,
+      77
+    ],
+    "fast": [
+      869,
+      547,
+      116,
+      111,
+      935,
+      601,
+      117,
+      111,
+      1251,
+      587,
+      118,
+      111
+    ],
+    "markov": [
+      1307,
+      132,
+      175,
+      105,
+      2587,
+      230,
+      256,
+      105,
+      4233,
+      643,
+      1031,
+      114
+    ]
+  },
+  "reps_per_law": 800,
+  "development_seed": 61304211,
+  "selected": [
+    1,
+    true,
+    true
+  ],
+  "fixed": {
+    "r": 64,
+    "n": 207,
+    "m": 60,
+    "cutoff": 4,
+    "gamma": 0.5612818154758926
+  },
+  "validation_seed": 61304212,
+  "validation_laws": [
+    "base",
+    "fast",
+    "markov",
+    "entry_null",
+    "shift_boundary",
+    "markov_null"
+  ],
+  "validation_reps": 10000,
+  "power_check": "three simultaneous one-sided 95% exact lower bounds above 0.90",
+  "code_sha256": {
+    "study1_local_cover_trial.py": "cd9920dbc87aae51a8c1a4d345e8fceacab843cc1a062c14b6ecd1037d5179d8",
+    "study1_local_cover.py": "5197f23b405b7943fa7eb6522a06408189f2b53557256d11056d282200a2c50f"
+  }
+}

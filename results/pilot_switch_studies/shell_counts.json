@@ -1,0 +1,114 @@
+[
+  {
+    "kind": "study1",
+    "level": "base",
+    "binomial": 8121,
+    "persistence": 4729,
+    "completion": 0,
+    "switch": 9209
+  },
+  {
+    "kind": "study1",
+    "level": "fast",
+    "binomial": 8046,
+    "persistence": 4746,
+    "completion": 0,
+    "switch": 9190
+  },
+  {
+    "kind": "study1",
+    "level": "entry_null",
+    "binomial": 497,
+    "persistence": 275,
+    "completion": 0,
+    "switch": 504
+  },
+  {
+    "kind": "study1",
+    "level": "quadrant",
+    "binomial": 0,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 0
+  },
+  {
+    "kind": "study1",
+    "level": "translated",
+    "binomial": 0,
+    "persistence": 0,
+    "completion": 0,
+    "switch": 0
+  },
+  {
+    "kind": "study1",
+    "level": "markov",
+    "binomial": 8073,
+    "persistence": 0,
+    "completion": 9722,
+    "switch": 9167
+  },
+  {
+    "kind": "study1",
+    "level": "markov_null",
+    "binomial": 505,
+    "persistence": 0,
+    "completion": 552,
+    "switch": 506
+  },
+  {
+    "kind": "power",
+    "level": 0.0,
+    "binomial": 8064,
+    "persistence": 4630,
+    "completion": 0,
+    "switch": 9207
+  },
+  {
+    "kind": "power",
+    "level": 0.01,
+    "binomial": 8079,
+    "persistence": 4715,
+    "completion": 0,
+    "switch": 8674
+  },
+  {
+    "kind": "power",
+    "level": 0.02,
+    "binomial": 8124,
+    "persistence": 4754,
+    "completion": 1,
+    "switch": 8301
+  },
+  {
+    "kind": "power",
+    "level": 0.035,
+    "binomial": 8056,
+    "persistence": 4819,
+    "completion": 0,
+    "switch": 7852
+  },
+  {
+    "kind": "power",
+    "level": 0.04003903195662393,
+    "binomial": 8063,
+    "persistence": 4691,
+    "completion": 1,
+    "switch": 7742
+  },
+  {
+    "kind": "power",
+    "level": 0.08,
+    "binomial": 8056,
+    "persistence": 4754,
+    "completion": 0,
+    "switch": 7467
+  },
+  {
+    "kind": "power",
+    "level": 1.0,
+    "binomial": 8109,
+    "persistence": 4832,
+    "completion": 0,
+    "switch": 8109
+  }
+]

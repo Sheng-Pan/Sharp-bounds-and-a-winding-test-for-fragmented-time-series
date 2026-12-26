@@ -1,0 +1,49 @@
+{
+  "budget": 1200,
+  "pilots": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    40,
+    48,
+    64,
+    80,
+    96
+  ],
+  "menu_size": 983,
+  "planning_qualified": 63,
+  "development_seed": 61221091,
+  "validation_seed": 61221092,
+  "validation_reps": 10000,
+  "highest_minimum_gain": {
+    "r": 24,
+    "n": 279,
+    "m": 4,
+    "cutoff": 6,
+    "gamma": 0.47270110987262154,
+    "envelope": 0.0499999999,
+    "powers": [
+      0.9306112272007707,
+      0.9282477216514073
+    ],
+    "min_gain": -0.026058125439570534,
+    "planning_lower": 0.9217085574149235
+  },
+  "fewest_longs": {
+    "r": 64,
+    "n": 207,
+    "m": 60,
+    "cutoff": 4,
+    "gamma": 0.5612818154758926,
+    "envelope": 0.0499999999,
+    "powers": [
+      0.916400314322909,
+      0.9125400567336218
+    ],
+    "min_gain": -0.04176579035735606,
+    "planning_lower": 0.902863248729588
+  }
+}
