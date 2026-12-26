@@ -1,0 +1,753 @@
+{
+  "records": {
+    "11224072": [
+      "Sperm-13-Cap_170601_Exp10-T0_info.txt",
+      "Sperm-4-Cap_170601_Exp15_info.txt",
+      "Sperm-8-Cap_170601_Exp23_info.txt",
+      "Sperm-5-Cap_170601_Exp16_info.txt",
+      "Sperm-7-Cap_170601_Exp21_info.txt",
+      "Sperm-3-Cap_170601_Exp12_info.txt",
+      "Sperm-11-Cap_170601_Exp30_info.txt",
+      "Sperm-1-Cap_170601_Exp9_info.txt",
+      "Sperm-10-Cap_170601_Exp27_info.txt",
+      "Sperm-2-Cap_170601_Exp10_info.txt",
+      "Sperm-3-Cap_170601_Exp12.tif",
+      "Sperm-6-Cap_170601_Exp18.tif",
+      "Sperm-11-Cap_170601_Exp30.tif",
+      "Sperm-12-Cap_170601_Exp3-T0.tif",
+      "z-axis-values-170601-Exp23.csv",
+      "z-axis-values-170601-Exp15.csv",
+      "z-axis-values-170601-Exp10.csv",
+      "z-axis-values-170601-Exp16.csv",
+      "z-axis-values-170601-Exp21.csv",
+      "z-axis-values-170601-Exp12.csv",
+      "z-axis-values-170601-Exp30.csv",
+      "z-axis-values-170601-Exp27.csv",
+      "z-axis-values-170601-Exp9.csv",
+      "Sperm-12-Cap_170601_Exp3-T0_info.txt",
+      "Sperm-6-Cap_170601_Exp18_info.txt",
+      "Sperm-9-Cap_170601_Exp24_info.txt",
+      "Sperm-1-Cap_170601_Exp9.tif",
+      "Sperm-2-Cap_170601_Exp10.tif",
+      "Sperm-4-Cap_170601_Exp15.tif",
+      "Sperm-5-Cap_170601_Exp16.tif",
+      "Sperm-7-Cap_170601_Exp21.tif",
+      "Sperm-8-Cap_170601_Exp23.tif",
+      "Sperm-10-Cap_170601_Exp27.tif",
+      "Sperm-9-Cap_170601_Exp24.tif",
+      "prvw170601.jpg",
+      "Sperm-13-Cap_170601_Exp10-T0.tif",
+      "z-axis-values-170601-Exp24.csv",
+      "z-axis-values-170601-Exp18.csv",
+      "z-axis-values-170601-Exp10-T0.csv",
+      "z-axis-values-170601-Exp3-T0.csv"
+    ],
+    "11238009": [
+      "Sperm-7-Cap_170602_Exp17_info.txt",
+      "Sperm-5-Cap_170602_Exp12_info.txt",
+      "Sperm-3-Cap_170602_Exp9_info.txt",
+      "Sperm-1-Cap_170602_Exp4_info.txt",
+      "Sperm-4-Cap_170602_Exp10_info.txt",
+      "Sperm-6-Cap_170602_Exp14_info.txt",
+      "Sperm-2-Cap_170602_Exp6_info.txt",
+      "prvw170602.tif",
+      "Sperm-1-Cap_170602_Exp4.tif",
+      "Sperm-2-Cap_170602_Exp6.tif",
+      "Sperm-3-Cap_170602_Exp9.tif",
+      "Sperm-4-Cap_170602_Exp10.tif",
+      "Sperm-5-Cap_170602_Exp12.tif",
+      "Sperm-6-Cap_170602_Exp14.tif",
+      "Sperm-7-Cap_170602_Exp17.tif",
+      "z-axis-values-170602-Exp6.csv",
+      "z-axis-values-170602-Exp10.csv",
+      "z-axis-values-170602-Exp14.csv",
+      "z-axis-values-170602-Exp17.csv",
+      "z-axis-values-170602-Exp12.csv",
+      "z-axis-values-170602-Exp9.csv",
+      "z-axis-values-170602-Exp4.csv"
+    ],
+    "11237174": [
+      "Sperm-3-Capac_170607_Exp6-T0_info.txt",
+      "Sperm-2-Cap_170607_Exp3-T0_info.txt",
+      "Sperm-4-Cap_170607_Exp7-T0_info.txt",
+      "Sperm-1-Cap_170607_Exp2_info.txt",
+      "Sperm-3-Cap_170607_Exp6-T0.tif",
+      "z-axis-values-170607-T0-Exp6-T0.csv",
+      "z-axis-values-170607-Exp7-T0.csv",
+      "prvw170607.jpg",
+      "Sperm-2-Cap_170607_Exp3-T0.tif",
+      "Sperm-1-Cap_170607_Exp2.tif",
+      "Sperm-4-Cap_170607_Exp7-T0.tif",
+      "z-axis-values-170607-Exp2.csv",
+      "z-axis-values-170607-Exp3-T0.csv"
+    ],
+    "11238630": [
+      "Sperm-6-Cap_170815_Exp13_info.txt",
+      "Sperm-7-Cap_170815_Exp15_info.txt",
+      "Sperm-8-Cap_170815_Exp18_info.txt",
+      "Sperm-2-Cap_170815_Exp3_info.txt",
+      "Sperm-3-Cap_170815_Exp9_info.txt",
+      "Sperm-1-Cap_170815_Exp2_info.txt",
+      "Sperm-1-Cap_170815_Exp2.tif",
+      "prvw170815.tif",
+      "Sperm-3-Cap_170815_Exp9.tif",
+      "Sperm-8-Cap_170815_Exp18.tif",
+      "z-axis-values-170815-Exp12.csv",
+      "z-axis-values-170815-Exp18.csv",
+      "z-axis-values-170815-Exp3.csv",
+      "z-axis-values-170815-Exp13.csv",
+      "Sperm-7-Cap_170815_Exp15.tif",
+      "Sperm-4-Cap_170815_Exp11_info.txt",
+      "Sperm-5-Cap_170815_Exp12_info.txt",
+      "Sperm-2-Cap_170815_Exp3.tif",
+      "Sperm-4-Cap_170815_Exp11.tif",
+      "Sperm-6-Cap_170815_Exp13.tif",
+      "Sperm-5-Cap_170815_Exp12.tif",
+      "z-axis-values-170815-Exp9.csv",
+      "z-axis-values-170815-Exp11.csv",
+      "z-axis-values-170815-Exp15.csv",
+      "z-axis-values-170815-Exp2.csv"
+    ],
+    "11238481": [
+      "z-axis-values-171108-Exp15.csv",
+      "z-axis-values-171108-Exp17.csv",
+      "z-axis-values-171108-Exp9.csv",
+      "z-axis-values-171108-Exp18.csv",
+      "z-axis-values-171108-Exp11.csv",
+      "z-axis-values-171108-Exp10.csv",
+      "Sperm-6-Cap_171108_Exp18_info.txt",
+      "Sperm-1-Cap_171108_Exp9_info.txt",
+      "Sperm-4-Cap_171108_Exp15_info.txt",
+      "prvw171108.tif",
+      "Sperm-5-Cap_171108_Exp17.tif",
+      "Sperm-2-Cap_171108_Exp10.tif",
+      "Sperm-5-Cap_171108_Exp17_info.txt",
+      "Sperm-3-Cap_171108_Exp11_info.txt",
+      "Sperm-2-Cap_171108_Exp10_info.txt",
+      "Sperm-4-Cap_171108_Exp15.tif",
+      "Sperm-1-Cap_171108_Exp9.tif",
+      "Sperm-3-Cap_171108_Exp11.tif",
+      "Sperm-6-Cap_171108_Exp18.tif"
+    ],
+    "11244698": [
+      "Sperm-4-Cap_181026_Exp14_info.txt",
+      "Sperm-5-Cap_181026_Exp17_info.txt",
+      "Sperm-3-Cap_181026_Exp13_info.txt",
+      "Sperm-11-Cap_181026_Exp28_info.txt",
+      "Sperm-10-Cap_181026_Exp27_info.txt",
+      "Sperm-1-Cap_181026_Exp6.tif",
+      "Sperm-10-Cap_181026_Exp27.tif",
+      "Sperm-7-Cap_181026_Exp23.tif",
+      "Sperm-4-Cap_181026_Exp14.tif",
+      "Sperm-9-Cap_181026_Exp26.tif",
+      "Sperm-3-Cap_181026_Exp13.tif",
+      "Sperm-6-Cap_181026_Exp22.tif",
+      "Sperm-2-Cap_181026_Exp9.tif",
+      "Sperm-1-Cap_181026_Exp6_info.txt",
+      "Sperm-6-Cap_181026_Exp22_info.txt",
+      "Sperm-2-Cap_181026_Exp9_info.txt",
+      "prvw181026.tif",
+      "z-axis-values-181026-Exp13.csv",
+      "z-axis-values-181026-Exp26.csv",
+      "z-axis-values-181026-Exp17.csv",
+      "z-axis-values-181026-Exp14.csv",
+      "z-axis-values-181026-Exp24.csv",
+      "z-axis-values-181026-Exp6.csv",
+      "Sperm-9-Cap_181026_Exp26_info.txt",
+      "Sperm-8-Cap_181026_Exp24.tif",
+      "Sperm-5-Cap_181026_Exp17.tif",
+      "Sperm-11-Cap_181026_Exp28.tif",
+      "Sperm-8-Cap_181026_Exp24_info.txt",
+      "Sperm-7-Cap_181026_Exp23_info.txt",
+      "z-axis-values-181026-Exp22.csv",
+      "z-axis-values-181026-Exp27.csv",
+      "z-axis-values-181026-Exp28.csv",
+      "z-axis-values-181026-Exp9.csv",
+      "z-axis-values-181026-Exp23.csv"
+    ],
+    "11248030": [
+      "Sperm-8-Cap_181030_Exp24.tif",
+      "Sperm-11-Cap_181030_Exp27.tif",
+      "Sperm-5-Cap_181030_Exp15.tif",
+      "Sperm-9-Cap_181030_Exp25.tif",
+      "Sperm-3-Cap_181030_Exp9.tif",
+      "Sperm-9-Cap_181030_Exp25_info.txt",
+      "Sperm-3-Cap_181030_Exp9_info.txt",
+      "Sperm-4-Cap_181030_Exp11_info.txt",
+      "Sperm-6-Cap_181030_Exp20_info.txt",
+      "Sperm-11-Cap_181030_Exp27_info.txt",
+      "z-axis-values-181030-Exp4.csv",
+      "z-axis-values-181030-Exp25.csv",
+      "z-axis-values-181030-Exp15.csv",
+      "z-axis-values-181030-Exp11.csv",
+      "Sperm-5-Cap_181030_Exp15_info.txt",
+      "Sperm-1-Cap_181030_Exp4_info.txt",
+      "Sperm-10-Cap_181030_Exp26_info.txt",
+      "z-axis-values-181030-Exp26.csv",
+      "z-axis-values-181030-Exp27.csv",
+      "z-axis-values-181030-Exp20.csv",
+      "Sperm-2-Cap_181030_Exp7.tif",
+      "Sperm-10-Cap_181030_Exp26.tif",
+      "Sperm-6-Cap_181030_Exp20.tif",
+      "Sperm-7-Cap_181030_Exp22.tif",
+      "Sperm-4-Cap_181030_Exp11.tif",
+      "Sperm-1-Cap_181030_Exp4.tif",
+      "Sperm-7-Cap_181030_Exp22_info.txt",
+      "Sperm-8-Cap_181030_Exp24_info.txt",
+      "Sperm-2-Cap_181030_Exp7_info.txt",
+      "prvw181030.tif",
+      "z-axis-values-181030-Exp9.csv",
+      "z-axis-values-181030-Exp24.csv",
+      "z-axis-values-181030-Exp22.csv",
+      "z-axis-values-181030-Exp7.csv"
+    ],
+    "11254480": [
+      "Sperm-2-Cap_181031_Exp12.tif",
+      "Sperm-3-Cap_181031_Exp20_info.txt",
+      "Sperm-4-Cap_181031_Exp21_info.txt",
+      "Sperm-1-Cap_181031_Exp7_info.txt",
+      "Sperm-1-Cap_181031_Exp7.tif",
+      "Sperm-3-Cap_181031_Exp20.tif",
+      "Sperm-4-Cap_181031_Exp21.tif",
+      "z-axis-values-181031-Exp12.csv",
+      "z-axis-values-181031-Exp7.csv",
+      "z-axis-values-181031-Exp20.csv",
+      "z-axis-values-181031-Exp21.csv",
+      "Sperm-2-Cap_181031_Exp12_info.txt",
+      "prvw181031.tif"
+    ],
+    "11264343": [
+      "Sperm-5-Cap_190326_Exp8.tif",
+      "Sperm-3-Cap_190326_Exp5.tif",
+      "Sperm-8-Cap_190326_Exp12.tif",
+      "Sperm-6-Cap_190326_Exp9.tif",
+      "Sperm-2-Cap_190326_Exp3.tif",
+      "Sperm-1-Cap_190326_Exp2.tif",
+      "Sperm-4-Cap_190326_Exp7.tif",
+      "prvw190326.tif",
+      "Sperm-5-Cap_190326_Exp8_info.txt",
+      "Sperm-8-Cap_190326_Exp12_info.txt",
+      "Sperm-6-Cap_190326_Exp9_info.txt",
+      "Sperm-2-Cap_190326_Exp3_info.txt",
+      "Sperm-7-Cap_190326_Exp10.tif",
+      "z-axis-values-190326-Exp12.csv",
+      "z-axis-values-190326-Exp5.csv",
+      "z-axis-values-190326-Exp9.csv",
+      "z-axis-values-190326-Exp3.csv",
+      "Sperm-4-Cap_190326_Exp7_info.txt",
+      "Sperm-1-Cap_190326_Exp2_info.txt",
+      "Sperm-3-Cap_190326_Exp5_info.txt",
+      "Sperm-7-Cap_190326_Exp10_info.txt",
+      "z-axis-values-190326-Exp10.csv",
+      "z-axis-values-190326-Exp7.csv",
+      "z-axis-values-190326-Exp2.csv",
+      "z-axis-values-190326-Exp8.csv"
+    ]
+  },
+  "notes": [
+    {
+      "record": 11224072,
+      "file": "Sperm-13-Cap_170601_Exp10-T0_info.txt",
+      "md5": "md5:32d421a4801e5f2ffb1abf7fad5ffffb",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-4-Cap_170601_Exp15_info.txt",
+      "md5": "md5:55652b92f8e523478718e6487d24b5a9",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-8-Cap_170601_Exp23_info.txt",
+      "md5": "md5:a51b4da15a159be755c061fe5a9cf75c",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-5-Cap_170601_Exp16_info.txt",
+      "md5": "md5:5c532f7d74b41bff8fd3cb39f8b9468f",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-7-Cap_170601_Exp21_info.txt",
+      "md5": "md5:353ff16bef391bb48e256738655beee9",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-3-Cap_170601_Exp12_info.txt",
+      "md5": "md5:4952598160bfafdd41674a0f6b4be0fe",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-11-Cap_170601_Exp30_info.txt",
+      "md5": "md5:4de3f91391df02fccd9dbcf1640f2fc3",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-1-Cap_170601_Exp9_info.txt",
+      "md5": "md5:73324746ed32a3d3991cf110ad5a64b1",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-10-Cap_170601_Exp27_info.txt",
+      "md5": "md5:362e85f6056443bd4d84706a683bab08",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-2-Cap_170601_Exp10_info.txt",
+      "md5": "md5:e7556bdf425ec2ee8d5bc5912a5e5ce5",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-12-Cap_170601_Exp3-T0_info.txt",
+      "md5": "md5:f3347b2afbd32eeddd220f0e268a8697",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-6-Cap_170601_Exp18_info.txt",
+      "md5": "md5:87fb1a53ea9db2d785c2c81c917942f3",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11224072,
+      "file": "Sperm-9-Cap_170601_Exp24_info.txt",
+      "md5": "md5:cd17f6cb9c4b74484b0829d7669042c2",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238009,
+      "file": "Sperm-7-Cap_170602_Exp17_info.txt",
+      "md5": "md5:7194816315dd4a92732def63f42103d4",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238009,
+      "file": "Sperm-5-Cap_170602_Exp12_info.txt",
+      "md5": "md5:7d432510f301548b5eaca1151252be92",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238009,
+      "file": "Sperm-3-Cap_170602_Exp9_info.txt",
+      "md5": "md5:a8a044c37131de173a2db0c25a661c64",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238009,
+      "file": "Sperm-1-Cap_170602_Exp4_info.txt",
+      "md5": "md5:e9cb7eaf3a0807191fa1847658126d89",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238009,
+      "file": "Sperm-4-Cap_170602_Exp10_info.txt",
+      "md5": "md5:b9c1e41742c24510c90c8a9c22f2d37a",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238009,
+      "file": "Sperm-6-Cap_170602_Exp14_info.txt",
+      "md5": "md5:22bdf30eca32738fb8d73f01d0f545ae",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238009,
+      "file": "Sperm-2-Cap_170602_Exp6_info.txt",
+      "md5": "md5:a45786b0ffc350029068eeea076f6b16",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11237174,
+      "file": "Sperm-3-Capac_170607_Exp6-T0_info.txt",
+      "md5": "md5:dd76326271ed614d49aae811626c783e",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11237174,
+      "file": "Sperm-2-Cap_170607_Exp3-T0_info.txt",
+      "md5": "md5:090035556a3dd2a4a201ffe154a86a62",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11237174,
+      "file": "Sperm-4-Cap_170607_Exp7-T0_info.txt",
+      "md5": "md5:15fd964a6c07d0f4c46e087b3a0ad723",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11237174,
+      "file": "Sperm-1-Cap_170607_Exp2_info.txt",
+      "md5": "md5:f0b939c82a5d7eb7fb9fb724a0d74f02",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-6-Cap_170815_Exp13_info.txt",
+      "md5": "md5:a894aa9e54895f54eac6e057e7c94519",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-7-Cap_170815_Exp15_info.txt",
+      "md5": "md5:ec3e7a2a56a08fd1b4b34fcfb69d16d3",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-8-Cap_170815_Exp18_info.txt",
+      "md5": "md5:767875c8163ac7eb1f5621cc02e757fb",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-2-Cap_170815_Exp3_info.txt",
+      "md5": "md5:2b05a26b1179ee479976534a277c1a4d",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-3-Cap_170815_Exp9_info.txt",
+      "md5": "md5:0f3b05e8919fc06db65388bd0fdfd287",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-1-Cap_170815_Exp2_info.txt",
+      "md5": "md5:61862a8919d42ca47e00c28b94e2cec0",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-4-Cap_170815_Exp11_info.txt",
+      "md5": "md5:1e4cdad3016343227b3cbb636fb0389c",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238630,
+      "file": "Sperm-5-Cap_170815_Exp12_info.txt",
+      "md5": "md5:243e8948a0d1e11c3ccb5c06ad0764c4",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238481,
+      "file": "Sperm-6-Cap_171108_Exp18_info.txt",
+      "md5": "md5:42f3c9a88c53f3a496e56b6988a3d5be",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238481,
+      "file": "Sperm-1-Cap_171108_Exp9_info.txt",
+      "md5": "md5:2dc495f561153cae4d122ac7ddcd540c",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238481,
+      "file": "Sperm-4-Cap_171108_Exp15_info.txt",
+      "md5": "md5:57dc90b2528b1a52e92d70aff0be2612",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238481,
+      "file": "Sperm-5-Cap_171108_Exp17_info.txt",
+      "md5": "md5:86115361462496db4646ce5343efecf0",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238481,
+      "file": "Sperm-3-Cap_171108_Exp11_info.txt",
+      "md5": "md5:298d9a442359a61cbe5eeb21c0bdd6b0",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11238481,
+      "file": "Sperm-2-Cap_171108_Exp10_info.txt",
+      "md5": "md5:a285d69270b02e37714681f8a3b45dd0",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-4-Cap_181026_Exp14_info.txt",
+      "md5": "md5:832244cba6274bacd7790810a56abc5b",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-5-Cap_181026_Exp17_info.txt",
+      "md5": "md5:fab0163495be70da490f9ff47d73244d",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-3-Cap_181026_Exp13_info.txt",
+      "md5": "md5:f75820183832657dd00fa4691aa16ad1",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-11-Cap_181026_Exp28_info.txt",
+      "md5": "md5:c9d0c93ff87e5f1f5bea9e0d5aee4c75",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-10-Cap_181026_Exp27_info.txt",
+      "md5": "md5:8e62bfbefca21d152f0b41c9b583a4fe",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-1-Cap_181026_Exp6_info.txt",
+      "md5": "md5:829e1c25d195e3f9719f9680b6389d0f",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-6-Cap_181026_Exp22_info.txt",
+      "md5": "md5:f458a57a1e29d5d9aa0135cfcee1c7df",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-2-Cap_181026_Exp9_info.txt",
+      "md5": "md5:12abac22e4c3f35c800229b89c4810e1",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-9-Cap_181026_Exp26_info.txt",
+      "md5": "md5:87b70638e2c32cd0accb84eaa79924a9",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-8-Cap_181026_Exp24_info.txt",
+      "md5": "md5:ce9ed47a5f0b259f52c10d68286467e4",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11244698,
+      "file": "Sperm-7-Cap_181026_Exp23_info.txt",
+      "md5": "md5:b16971fd51a8caf6bfa60081faf20e32",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-9-Cap_181030_Exp25_info.txt",
+      "md5": "md5:ccac5ba34a8e5516a7b34340979bb9e3",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-3-Cap_181030_Exp9_info.txt",
+      "md5": "md5:efaed952da7d16f6f453e04ee19b7a40",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-4-Cap_181030_Exp11_info.txt",
+      "md5": "md5:6b5aaa2131713500914a4d18852d95f2",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-6-Cap_181030_Exp20_info.txt",
+      "md5": "md5:e90614fe3f2ae84b47c0bc2bf8b7ca85",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-11-Cap_181030_Exp27_info.txt",
+      "md5": "md5:8d11480340062964cfe9aea3db7e4e5c",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-5-Cap_181030_Exp15_info.txt",
+      "md5": "md5:5726fd0546b75ba3b386b53401ba62da",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-1-Cap_181030_Exp4_info.txt",
+      "md5": "md5:e95726e24f1432ff05d60f471f47c3a0",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-10-Cap_181030_Exp26_info.txt",
+      "md5": "md5:d22e5a2ba58a3a2d43eb05ebd69eb1d4",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-7-Cap_181030_Exp22_info.txt",
+      "md5": "md5:3a366b55a8c6372a3ea695d90cad2d95",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-8-Cap_181030_Exp24_info.txt",
+      "md5": "md5:7a6f30550298bd3d746f844dcedc0101",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11248030,
+      "file": "Sperm-2-Cap_181030_Exp7_info.txt",
+      "md5": "md5:efaed952da7d16f6f453e04ee19b7a40",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11254480,
+      "file": "Sperm-3-Cap_181031_Exp20_info.txt",
+      "md5": "md5:efaed952da7d16f6f453e04ee19b7a40",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11254480,
+      "file": "Sperm-4-Cap_181031_Exp21_info.txt",
+      "md5": "md5:efaed952da7d16f6f453e04ee19b7a40",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11254480,
+      "file": "Sperm-1-Cap_181031_Exp7_info.txt",
+      "md5": "md5:efaed952da7d16f6f453e04ee19b7a40",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11254480,
+      "file": "Sperm-2-Cap_181031_Exp12_info.txt",
+      "md5": "md5:efaed952da7d16f6f453e04ee19b7a40",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-5-Cap_190326_Exp8_info.txt",
+      "md5": "md5:e05af98ce14c5132a37169fc6b9c1eee",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-8-Cap_190326_Exp12_info.txt",
+      "md5": "md5:d7b9651f7b0cba8e782e4cf4188535c4",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-6-Cap_190326_Exp9_info.txt",
+      "md5": "md5:d47d3c52a97ae422092b30006dad9050",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-2-Cap_190326_Exp3_info.txt",
+      "md5": "md5:ad737f5c0154473b0f4a2b9e48a5e2a8",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-4-Cap_190326_Exp7_info.txt",
+      "md5": "md5:83d043b1e6b592224ff8bcbab58dabd2",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-1-Cap_190326_Exp2_info.txt",
+      "md5": "md5:cfc75a78fa17e29080fe37528ab55ea8",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-3-Cap_190326_Exp5_info.txt",
+      "md5": "md5:2d61f7ccf1cf709eb3f02cddf683a60c",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    },
+    {
+      "record": 11264343,
+      "file": "Sperm-7-Cap_190326_Exp10_info.txt",
+      "md5": "md5:479622d1cdfcfeb4698437fcca43e982",
+      "possible_linkage_fields": [],
+      "nonempty_comments": 0
+    }
+  ]
+}

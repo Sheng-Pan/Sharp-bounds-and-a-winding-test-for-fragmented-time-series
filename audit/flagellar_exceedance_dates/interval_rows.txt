@@ -1,0 +1,7 @@
+Short-word projection & 0 & 4 & 12 & \([0.0000,0.8575]\) & 0.9444 \\
+Long-word projection & 3 & 0 & 12 & \([0.0005,0.9906]\) & 0.9681 \\
+Direct binomial & 3 & 0 & 12 & \([0.0084,0.9057]\) & 0.8319 \\
+Mixed projection & 3 & 4 & 24 & \([0.0003,0.8832]\) & 0.9452 \\
+Short-word projection \(\cap\) direct binomial & 3 & 4 & 24 & \([0.0042,0.8837]\) & 0.8628 \\
+Long-word projection & 6 & 0 & 24 & \([0.0103,0.9638]\) & 0.9151 \\
+Direct binomial & 6 & 0 & 24 & \([0.0433,0.7772]\) & 0.6840 \\
